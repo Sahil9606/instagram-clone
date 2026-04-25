@@ -1,0 +1,33 @@
+.comment-input {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid var(--border);
+  padding: 8px 16px;
+  gap: 8px;
+}
+
+.comment-input input {
+  flex: 1;
+  border: none;
+  background: none;
+  font-size: 14px;
+  color: var(--text-primary);
+  padding: 6px 0;
+}
+
+.comment-input input::placeholder { color: var(--text-secondary); }
+
+.post-btn {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: opacity 0.2s;
+}
+
+.post-btn:hover { opacity: 0.7; }
+.post-btn:disabled { opacity: 0.4; cursor: default; }

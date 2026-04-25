@@ -1,0 +1,161 @@
+.auth-page {
+  min-height: 100vh;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  padding: 40px 40px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.auth-logo {
+  font-size: 52px;
+  font-family: 'Billabong', cursive, serif;
+  font-weight: 400;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+
+.auth-tagline {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-align: center;
+  line-height: 1.4;
+}
+
+.auth-error {
+  width: 100%;
+  background: #ffd6d6;
+  color: var(--danger);
+  padding: 10px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.auth-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-form input {
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 10px 8px;
+  font-size: 12px;
+  color: var(--text-primary);
+  transition: border-color 0.2s;
+}
+
+.auth-form input:focus { border-color: var(--text-secondary); }
+.auth-form input::placeholder { color: var(--text-secondary); }
+
+.auth-submit {
+  width: 100%;
+  background: var(--primary);
+  color: white;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+  transition: opacity 0.2s;
+}
+
+.auth-submit:hover { opacity: 0.9; }
+.auth-submit:disabled { opacity: 0.4; cursor: default; }
+
+.auth-divider {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.facebook-login {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #385185;
+  transition: opacity 0.2s;
+}
+
+.facebook-login:hover { opacity: 0.7; }
+
+.forgot-password {
+  font-size: 12px;
+  color: var(--text-link);
+  margin-top: 8px;
+}
+
+.auth-terms {
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: center;
+  line-height: 1.5;
+}
+
+.auth-terms a { color: var(--text-secondary); font-weight: 600; }
+
+.auth-switch {
+  padding: 16px 40px;
+  text-align: center;
+}
+
+.auth-switch p { font-size: 14px; }
+.auth-switch a { color: var(--primary); }
+
+.auth-app-links {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.auth-app-links p {
+  font-size: 14px;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.app-badges {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.app-badges img { height: 36px; }

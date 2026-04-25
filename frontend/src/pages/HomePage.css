@@ -1,0 +1,44 @@
+.home-page {
+  max-width: 935px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: flex;
+  gap: 28px;
+}
+
+.home-feed {
+  flex: 1;
+  max-width: 614px;
+  min-width: 0;
+}
+
+.home-sidebar {
+  width: 293px;
+  flex-shrink: 0;
+}
+
+.feed-loading { display: flex; flex-direction: column; gap: 24px; }
+.post-skeleton { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+
+.empty-feed {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.empty-feed h3 { font-size: 22px; font-weight: 300; margin-bottom: 8px; }
+.empty-feed p { color: var(--text-secondary); font-size: 14px; }
+
+.end-feed {
+  text-align: center;
+  padding: 24px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .home-sidebar { display: none; }
+  .home-feed { max-width: 100%; }
+}

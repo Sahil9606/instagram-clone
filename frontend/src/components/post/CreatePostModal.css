@@ -1,0 +1,152 @@
+.create-post-modal {
+  background: var(--surface);
+  border-radius: 12px;
+  width: 90vw;
+  max-width: 700px;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.2s ease;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.close-btn, .back-btn {
+  font-size: 20px;
+  color: var(--text-primary);
+  z-index: 1;
+}
+
+.share-btn {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  z-index: 1;
+}
+
+.share-btn:disabled { opacity: 0.5; }
+
+.modal-error {
+  background: #ffd6d6;
+  color: var(--danger);
+  padding: 10px 16px;
+  font-size: 13px;
+}
+
+.upload-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 40px;
+  gap: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.upload-area:hover { background: var(--bg); }
+.upload-icon { font-size: 80px; color: var(--text-primary); }
+.upload-title { font-size: 22px; font-weight: 300; }
+.upload-sub { font-size: 14px; color: var(--text-secondary); }
+
+.select-btn {
+  background: var(--primary);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.select-btn:hover { background: var(--primary-hover); }
+
+.edit-area {
+  display: flex;
+  overflow: hidden;
+  flex: 1;
+}
+
+.preview-section {
+  flex: 1;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.preview-media {
+  width: 100%;
+  max-height: 440px;
+  object-fit: contain;
+}
+
+.preview-thumbs {
+  display: flex;
+  gap: 4px;
+  padding: 8px;
+  overflow-x: auto;
+}
+
+.preview-thumbs .thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+.caption-section {
+  width: 340px;
+  padding: 16px;
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+}
+
+.caption-section textarea {
+  width: 100%;
+  border: none;
+  resize: none;
+  font-size: 14px;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.char-count {
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: right;
+}
+
+.location-input {
+  border: none;
+  border-top: 1px solid var(--border);
+  padding: 12px 0;
+  font-size: 14px;
+  color: var(--text-primary);
+  width: 100%;
+}
+
+.location-input::placeholder { color: var(--text-secondary); }
